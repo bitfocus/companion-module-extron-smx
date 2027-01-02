@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "extron-smx",
+	"name": "extron-smx",
+	"shortname": "SMX",
+	"description": "Controls an Extron SMX matrix switcher",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-extron-smx.git",
+	"bugs": "https://github.com/bitfocus/companion-module-extron-smx/issues",
+	"maintainers": [
+		{
+			"name": "Nigel Brown",
+			"email": "eventreplay@outlook.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Extron",
+	"products": ["SMX"],
+	"keywords": ["Matrix", "Router"]
+}
